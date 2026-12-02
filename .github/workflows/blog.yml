@@ -1,0 +1,14 @@
+name: Build blog
+
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: ${{ github.event_name != 'push' || !github.event.deleted }}
+    uses: zhewanyiershinicheng/blog_origin/.github/workflows/hexo-build.yml@main

@@ -1,0 +1,49 @@
+name: Build Hexo from main and posts
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - name: Check out the site from main
+        uses: actions/checkout@v6
+        with:
+          ref: refs/heads/main
+          path: site
+          persist-credentials: false
+
+      - name: Check out the articles from posts
+        uses: actions/checkout@v6
+        with:
+          ref: refs/heads/posts
+          path: posts
+          persist-credentials: false
+
+      - name: Replace the site's article directory
+        run: |
+          mkdir -p -- ../posts/source/_posts source/_posts
+          rsync -a --delete -- ../posts/source/_posts/ source/_posts/
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Upload the generated blog
+        uses: actions/upload-artifact@v7
+        with:
+          name: blog
+          path: site/public/
+          if-no-files-found: error

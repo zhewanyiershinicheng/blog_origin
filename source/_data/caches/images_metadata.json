@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "images": {
+    "https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/avatar/round/3442075.svg": {
+      "updatedAt": "2026-12-03T19:14:15.571Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 512,
+        "height": 512
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          213.0922,
+          39.5689,
+          45.6228,
+          0.7864
+        ]
+      }
+    },
+    "https://tfro.top/643a1498d04fc7132dc5fdae92d06e6f.png": {
+      "updatedAt": "2026-12-03T19:14:15.091Z",
+      "error": "Local image route not found: 643a1498d04fc7132dc5fdae92d06e6f.png",
+      "retryAfter": 1796411655091
+    },
+    "https://tfro.top/image.png": {
+      "updatedAt": "2026-12-03T19:14:15.089Z",
+      "error": "Local image route not found: image.png",
+      "retryAfter": 1796411655089
+    }
+  }
+}

@@ -3,17 +3,19 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: ''
-keywords:
-author: John Doe
-language: en
+title: chongkaiSpace
+subtitle: '开始做一件事，最好的时间是现在，其次才是过去。'
+description: '一个人的能认识到的终究有限，因此才需要互通有无'
+keywords: 'Web Security'
+author: chongkai
+language: 
+    - zh-CN
+    - en
 timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://tfro.top
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -97,6 +99,10 @@ ignore:
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: stellar
+
+inject:
+  script:
+    - <script src="/js/custom.js?1"></script>
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment

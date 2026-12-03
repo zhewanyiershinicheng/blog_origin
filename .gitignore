@@ -1,8 +1,14 @@
-.DS_Store
-Thumbs.db
-db.json
-*.log
 node_modules/
 public/
-.deploy*/
-_multiconfig.yml
+.deploy_git/
+db.json
+*.log
+
+# 旧版主题备份
+themes/stellar-backup/
+
+# 配置文件备份
+*.bak
+
+# 敏感信息
+.env
